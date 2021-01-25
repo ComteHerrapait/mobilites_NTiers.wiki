@@ -6,7 +6,8 @@ Nous utilisons 3 tables pour stocker les données :
 * partners
 
 ## Users
-### Colonnes
+Représente un compte utilisateur de l'application.
+### Colonnes :
 * user_id -> ID
 * username -> nom d'utilisateur
 * password -> mot de passe hashé
@@ -19,6 +20,7 @@ Nous utilisons 3 tables pour stocker les données :
 * comment -> commentaire sur l'utilisateur
 
 ## Mobilities
+Associe un utilisateur et un partenaire avec une date de début et une date de fin pour décrire une demande de mobilité
 ### Colonnes
 * mobility_id -> ID
 * date_start -> date de début
@@ -27,6 +29,7 @@ Nous utilisons 3 tables pour stocker les données :
 * user_id -> ID de l'utilisateur
 
 ## Partners
+Représente un partenaire de l'école, par exemple une université.
 ### Colonnes
 * partner_id -> ID
 * name -> nom du partenaire
